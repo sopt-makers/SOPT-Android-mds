@@ -8,6 +8,7 @@ class MdsColors(
     val bg: MdsBgColors,
     val fg: MdsFgColors,
     val stroke: MdsStrokeColors,
+    val deco: MdsDecoColors,
     val isLight: Boolean
 )
 
@@ -108,4 +109,15 @@ data class MdsStrokeColors(
     data class Secondary(val default: Color, val subtle: Color)
     data class Information(val subtle: Color)
     data class Danger(val default: Color)
+}
+
+@Immutable
+data class MdsDecoColors(
+    val pink: Pink,
+    val purple: Purple,
+    val mint: Mint
+) {
+    data class Pink(val pink100: Color, val pink200: Color, val pink300: Color)
+    data class Purple(val purple100: Color, val purple200: Color, val purple300: Color)
+    data class Mint(val mint100: Color, val mint200: Color, val mint300: Color)
 }
