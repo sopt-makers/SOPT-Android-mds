@@ -23,6 +23,7 @@ fun MdsTextButton(
     enabled: Boolean = true,
     type: MdsTextButtonType = MdsTextButtonType.DEFAULT,
     size: MdsTextButtonSize = MdsTextButtonSize.SMALL,
+    showSuffix: Boolean = true,
     onClick: () -> Unit
 ) {
     val interactionSource = remember { MutableInteractionSource() }
@@ -52,12 +53,14 @@ fun MdsTextButton(
             overflow = TextOverflow.Ellipsis,
         )
 
-        Icon(
-            imageVector = ImageVector.vectorResource(R.drawable.ic_chevron_right_outlined),
-            contentDescription = null,
-            tint = color,
-            modifier = Modifier
-                .size(size.iconSize)
-        )
+        if (showSuffix) {
+            Icon(
+                imageVector = ImageVector.vectorResource(R.drawable.ic_chevron_right_outlined),
+                contentDescription = null,
+                tint = color,
+                modifier = Modifier
+                    .size(size.iconSize)
+            )
+        }
     }
 }
