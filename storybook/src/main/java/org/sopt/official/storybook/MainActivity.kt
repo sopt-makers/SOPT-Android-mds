@@ -133,6 +133,16 @@ class MainActivity : ComponentActivity() {
                                 }
                             }
                         }
+
+                        item {
+                            Item(
+                                text = "Tabs"
+                            ) {
+                                Intent(context, TabActivity::class.java).apply {
+                                    context.startActivity(this)
+                                }
+                            }
+                        }
                     }
                 }
             }

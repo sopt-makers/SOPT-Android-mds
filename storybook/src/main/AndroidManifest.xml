@@ -66,5 +66,9 @@
             android:name=".SnackbarActivity"
             android:exported="false"
             android:launchMode="singleTop" />
+        <activity
+            android:name=".TabActivity"
+            android:exported="false"
+            android:launchMode="singleTop" />
     </application>
 </manifest>
