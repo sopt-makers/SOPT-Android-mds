@@ -433,6 +433,9 @@ object MdsIcons {
     val instagramFilled = R.drawable.ic_instagram_filled
 
     @DrawableRes
+    val instagramBadgeFilled = R.drawable.ic_instagram_badge_filled
+
+    @DrawableRes
     val italicOutlined = R.drawable.ic_italic_outlined
 
     @DrawableRes
@@ -577,6 +580,12 @@ object MdsIcons {
     val plusSquareOutlined = R.drawable.ic_plus_square_outlined
 
     @DrawableRes
+    val pokeFilled = R.drawable.ic_poke_filled
+
+    @DrawableRes
+    val pokeOutlined = R.drawable.ic_poke_outlined
+
+    @DrawableRes
     val powerOutlined = R.drawable.ic_power_outlined
 
     @DrawableRes
@@ -614,6 +623,9 @@ object MdsIcons {
 
     @DrawableRes
     val slidersOutlined = R.drawable.ic_sliders_outlined
+
+    @DrawableRes
+    val starFilled = R.drawable.ic_star_filled
 
     @DrawableRes
     val switchHorizontalOutlined = R.drawable.ic_switch_horizontal_outlined
@@ -752,6 +764,9 @@ object MdsIcons {
 
     @DrawableRes
     val xCloseOutlined = R.drawable.ic_x_close_outlined
+
+    @DrawableRes
+    val youtubeFilled = R.drawable.ic_youtube_filled
 
     @DrawableRes
     val zoomInFilled = R.drawable.ic_zoom_in_filled
