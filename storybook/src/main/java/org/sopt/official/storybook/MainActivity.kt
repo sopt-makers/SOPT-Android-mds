@@ -143,6 +143,16 @@ class MainActivity : ComponentActivity() {
                                 }
                             }
                         }
+
+                        item {
+                            Item(
+                                text = "TopNavigation"
+                            ) {
+                                Intent(context, TopNavigationActivity::class.java).apply {
+                                    context.startActivity(this)
+                                }
+                            }
+                        }
                     }
                 }
             }
