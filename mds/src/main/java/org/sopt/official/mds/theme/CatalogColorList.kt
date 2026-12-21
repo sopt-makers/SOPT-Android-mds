@@ -1,6 +1,7 @@
 package org.sopt.official.mds.theme
 
 import androidx.compose.ui.graphics.Color
+import org.sopt.official.mds.foundation.base.annotation.BaseColorToken
 import org.sopt.official.mds.foundation.base.blue100
 import org.sopt.official.mds.foundation.base.blue200
 import org.sopt.official.mds.foundation.base.blue300
@@ -38,6 +39,9 @@ import org.sopt.official.mds.foundation.base.green700
 import org.sopt.official.mds.foundation.base.green800
 import org.sopt.official.mds.foundation.base.green900
 import org.sopt.official.mds.foundation.base.green950
+import org.sopt.official.mds.foundation.base.mint100
+import org.sopt.official.mds.foundation.base.mint200
+import org.sopt.official.mds.foundation.base.mint300
 import org.sopt.official.mds.foundation.base.orange100
 import org.sopt.official.mds.foundation.base.orange200
 import org.sopt.official.mds.foundation.base.orange300
@@ -49,6 +53,12 @@ import org.sopt.official.mds.foundation.base.orange700
 import org.sopt.official.mds.foundation.base.orange800
 import org.sopt.official.mds.foundation.base.orange900
 import org.sopt.official.mds.foundation.base.orange950
+import org.sopt.official.mds.foundation.base.pink100
+import org.sopt.official.mds.foundation.base.pink200
+import org.sopt.official.mds.foundation.base.pink300
+import org.sopt.official.mds.foundation.base.purple100
+import org.sopt.official.mds.foundation.base.purple200
+import org.sopt.official.mds.foundation.base.purple300
 import org.sopt.official.mds.foundation.base.red100
 import org.sopt.official.mds.foundation.base.red200
 import org.sopt.official.mds.foundation.base.red300
@@ -77,6 +87,7 @@ data class ColorToken(
     val color: Color
 )
 
+@OptIn(BaseColorToken::class)
 val grayTokens = listOf(
     ColorToken("gray0", gray0),
     ColorToken("gray10", gray10),
@@ -95,6 +106,7 @@ val grayTokens = listOf(
     ColorToken("gray950", gray950),
 )
 
+@OptIn(BaseColorToken::class)
 val orangeTokens = listOf(
     ColorToken("orange50", orange50),
     ColorToken("orange100", orange100),
@@ -109,6 +121,7 @@ val orangeTokens = listOf(
     ColorToken("orange950", orange950),
 )
 
+@OptIn(BaseColorToken::class)
 val blueTokens = listOf(
     ColorToken("blue50", blue50),
     ColorToken("blue100", blue100),
@@ -123,6 +136,7 @@ val blueTokens = listOf(
     ColorToken("blue950", blue950),
 )
 
+@OptIn(BaseColorToken::class)
 val redTokens = listOf(
     ColorToken("red50", red50),
     ColorToken("red100", red100),
@@ -137,6 +151,7 @@ val redTokens = listOf(
     ColorToken("red950", red950),
 )
 
+@OptIn(BaseColorToken::class)
 val greenTokens = listOf(
     ColorToken("green50", green50),
     ColorToken("green100", green100),
@@ -151,6 +166,7 @@ val greenTokens = listOf(
     ColorToken("green950", green950),
 )
 
+@OptIn(BaseColorToken::class)
 val yellowTokens = listOf(
     ColorToken("yellow50", yellow50),
     ColorToken("yellow100", yellow100),
@@ -163,4 +179,17 @@ val yellowTokens = listOf(
     ColorToken("yellow800", yellow800),
     ColorToken("yellow900", yellow900),
     ColorToken("yellow950", yellow950),
+)
+
+@OptIn(BaseColorToken::class)
+val decoTokens = listOf(
+    ColorToken("pink100", pink100),
+    ColorToken("pink200", pink200),
+    ColorToken("pink300", pink300),
+    ColorToken("purple100", purple100),
+    ColorToken("purple200", purple200),
+    ColorToken("purple300", purple300),
+    ColorToken("mint100", mint100),
+    ColorToken("mint200", mint200),
+    ColorToken("mint300", mint300),
 )
