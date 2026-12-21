@@ -41,6 +41,7 @@ import kotlinx.coroutines.launch
 import org.sopt.official.mds.components.chip.MdsChip
 import org.sopt.official.mds.theme.SoptTheme
 import org.sopt.official.mds.theme.blueTokens
+import org.sopt.official.mds.theme.decoTokens
 import org.sopt.official.mds.theme.grayTokens
 import org.sopt.official.mds.theme.greenTokens
 import org.sopt.official.mds.theme.orangeTokens
@@ -378,6 +379,23 @@ private fun BaseColorTokenSection() {
                 color = yellowTokens[it].color
             )
         }
+
+        item(
+            span = { GridItemSpan(maxLineSpan) }
+        ) {
+            Text(
+                text = "Deco",
+                style = SoptTheme.typography.heading4,
+                color = SoptTheme.colors.fg.neutral.bold
+            )
+        }
+
+        items(decoTokens.size) {
+            ColorCard(
+                name = decoTokens[it].name,
+                color = decoTokens[it].color
+            )
+        }
     }
 }
 
@@ -475,6 +493,18 @@ private fun SemanticColorTokenSection() {
         "danger.default" to SoptTheme.colors.stroke.danger.default
     )
 
+    val decoColors = listOf(
+        "deco.pink.pink100" to SoptTheme.colors.deco.pink.pink100,
+        "deco.pink.pink200" to SoptTheme.colors.deco.pink.pink200,
+        "deco.pink.pink300" to SoptTheme.colors.deco.pink.pink300,
+        "deco.purple.purple100" to SoptTheme.colors.deco.purple.purple100,
+        "deco.purple.purple200" to SoptTheme.colors.deco.purple.purple200,
+        "deco.purple.purple300" to SoptTheme.colors.deco.purple.purple300,
+        "deco.mint.mint100" to SoptTheme.colors.deco.mint.mint100,
+        "deco.mint.mint200" to SoptTheme.colors.deco.mint.mint200,
+        "deco.mint.mint300" to SoptTheme.colors.deco.mint.mint300
+    )
+
     LazyVerticalGrid(
         columns = GridCells.Fixed(3),
         modifier = Modifier.fillMaxSize(),
@@ -530,6 +560,23 @@ private fun SemanticColorTokenSection() {
             ColorCard(
                 name = strokeColors[it].first,
                 color = strokeColors[it].second
+            )
+        }
+
+        item(
+            span = { GridItemSpan(maxLineSpan) }
+        ) {
+            Text(
+                text = "Deco",
+                style = SoptTheme.typography.heading4,
+                color = SoptTheme.colors.fg.neutral.bold
+            )
+        }
+
+        items(decoColors.size) {
+            ColorCard(
+                name = decoColors[it].first,
+                color = decoColors[it].second
             )
         }
     }
